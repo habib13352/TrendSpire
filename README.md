@@ -1,30 +1,30 @@
 <!-- TRENDING_START -->
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-03 22:50 UTC_
+_Last updated: 2026-12-04 12:03 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 34382 | Python | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 338940 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
 
-| [obra/superpowers](https://github.com/obra/superpowers) | 332226 | Shell | An agentic skills framework & software development methodology that works. |
+| [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 90867 | C++ | Bitcoin Core integration/staging tree |
 
-| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 70499 | Python | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | 16719 | TypeScript | The Open Standard for Generative UI |
 
-| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 75268 | Python | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
+| [andrewyng/openworker](https://github.com/andrewyng/openworker) | 20180 | Python | No description provided. |
 
-| [cursor/plugins](https://github.com/cursor/plugins) | 21356 | TypeScript | Cursor plugin specification and official plugins |
+| [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | 21197 | Unknown | 🎓 Um caminho para a educação autodidata em Ciência da Computação! |
 
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 216208 | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. |
+| [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | 2877 | Kotlin | A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty |
 
-| [nginx/nginx](https://github.com/nginx/nginx) | 34348 | C | The official NGINX Open Source repository. |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | 31089 | TypeScript | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
 
-| [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 13736 | C++ | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
+| [cursor/plugins](https://github.com/cursor/plugins) | 21518 | TypeScript | Cursor plugin specification and official plugins |
 
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 78544 | HTML | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 60444 | TypeScript | Chrome DevTools for coding agents |
 
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 80196 | Python | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124729 | TypeScript | TradingAgents: Towards Agentic Finance Research |
 <!-- TRENDING_END -->
 
 # TrendSpire
