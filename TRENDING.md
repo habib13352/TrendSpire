@@ -1,26 +1,26 @@
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-06 04:52 UTC_
+_Last updated: 2026-12-06 19:45 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [Infisical/infisical](https://github.com/Infisical/infisical) | 32072 | TypeScript | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 53472 | C++ | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
 
-| [jundot/omlx](https://github.com/jundot/omlx) | 24528 | Python | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar |
+| [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 91605 | C++ | Bitcoin Core integration/staging tree |
 
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 81292 | Python | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| [andrewyng/openworker](https://github.com/andrewyng/openworker) | 21276 | Python | No description provided. |
 
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 340618 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
+| [jundot/omlx](https://github.com/jundot/omlx) | 24699 | Python | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar |
 
-| [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 91342 | C++ | Bitcoin Core integration/staging tree |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | 32476 | TypeScript | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
 
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 52185 | C++ | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 61282 | TypeScript | Chrome DevTools for coding agents |
 
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137701 | C++ | LLM inference in C/C++ |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 124303 | Python | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. |
 
-| [cursor/plugins](https://github.com/cursor/plugins) | 21947 | TypeScript | Cursor plugin specification and official plugins |
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 7074 | Python | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
 
-| [thesysdev/openui](https://github.com/thesysdev/openui) | 18391 | TypeScript | The Open Standard for Generative UI |
+| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 81591 | Python | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
 
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 77420 | Python | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | 19086 | TypeScript | The Open Standard for Generative UI |
