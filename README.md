@@ -1,30 +1,30 @@
 <!-- TRENDING_START -->
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-08 09:01 UTC_
+_Last updated: 2026-12-08 22:55 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 9407 | Python | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 62205 | TypeScript | Chrome DevTools for coding agents |
 
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 56984 | C++ | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. |
+| [helm/helm](https://github.com/helm/helm) | 30713 | Go | The Kubernetes Package Manager |
 
-| [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 92160 | C++ | Bitcoin Core integration/staging tree |
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 9978 | Python | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one |
 
-| [thesysdev/openui](https://github.com/thesysdev/openui) | 21040 | TypeScript | The Open Standard for Generative UI |
+| [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 83370 | TypeScript | 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated |
 
-| [Infisical/infisical](https://github.com/Infisical/infisical) | 33237 | TypeScript | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
+| [prettier/prettier](https://github.com/prettier/prettier) | 52647 | JavaScript | Prettier is an opinionated code formatter. |
 
-| [jesdga95/basalt](https://github.com/jesdga95/basalt) | 4282 | C++ | Local inference engine optimized for NVIDIA Blackwell |
+| [fluxcd/flux2](https://github.com/fluxcd/flux2) | 8677 | Go | Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. |
 
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 12248 | Rust | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. |
+| [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 82355 | Python | Learn AI Engineering! Learn it. Build it. Ship it for others. |
 
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | 82300 | Python | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | 21483 | TypeScript | The Open Standard for Generative UI |
 
-| [jundot/omlx](https://github.com/jundot/omlx) | 25082 | Python | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar |
+| [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 79080 | Java | Free and Open Source, Distributed, RESTful Search Engine |
 
-| [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 54827 | Unknown | A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python |
+| [nodejs/node](https://github.com/nodejs/node) | 123734 | JavaScript | Node.js JavaScript runtime ✨🐢🚀✨ |
 <!-- TRENDING_END -->
 
 # TrendSpire
