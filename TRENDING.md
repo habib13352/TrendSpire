@@ -1,26 +1,26 @@
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-14 03:01 UTC_
+_Last updated: 2026-12-14 11:35 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 39229 | JavaScript | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 102566 | TypeScript | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
 
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 212146 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 39850 | JavaScript | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
 
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 87108 | JavaScript | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
+| [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 4583 | Go | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. |
 
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 12099 | TypeScript | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 12249 | Rust | Minecraft 26.3 rewritten in Rust. |
 
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 94266 | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. |
+| [openai/skills](https://github.com/openai/skills) | 29626 | Python | Skills Catalog for Codex |
 
-| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 53487 | TypeScript | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 79605 | Python | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) |
 
-| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 40271 | Rust | Hundreds of models & providers. One command to find what runs on your hardware. |
+| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 13912 | TypeScript | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
 
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 271724 | Python | The agent that grows with you |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 40522 | Rust | Hundreds of models & providers. One command to find what runs on your hardware. |
 
-| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 49116 | Python | Kronos: A Foundation Model for the Language of Financial Markets |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 53762 | TypeScript | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. |
 
-| [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | 10327 | Python | Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 271978 | Python | The agent that grows with you |
