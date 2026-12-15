@@ -1,26 +1,26 @@
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-15 09:18 UTC_
+_Last updated: 2026-12-15 17:39 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 105419 | TypeScript | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 15394 | Python | Autonomous Hacking Agent for Red Team |
 
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 40707 | JavaScript | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 106278 | TypeScript | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
 
-| [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 5215 | Go | Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 272822 | Python | The agent that grows with you |
 
-| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 13353 | Rust | Minecraft 26.3 rewritten in Rust. |
+| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 13733 | Rust | Minecraft 26.3 rewritten in Rust. |
 
-| [openai/skills](https://github.com/openai/skills) | 30073 | Python | Skills Catalog for Codex |
+| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 17152 | TypeScript | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
 
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 80268 | Python | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) |
+| [obra/superpowers](https://github.com/obra/superpowers) | 338339 | Shell | An agentic skills framework & software development methodology that works. |
 
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 16198 | TypeScript | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 40995 | JavaScript | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
 
-| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 40968 | Rust | Hundreds of models & providers. One command to find what runs on your hardware. |
+| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 49380 | Python | Kronos: A Foundation Model for the Language of Financial Markets |
 
-| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 54313 | TypeScript | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 348019 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
 
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 272509 | Python | The agent that grows with you |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 1657 | Rust | A fast, native Microsoft Teams chat client. |
