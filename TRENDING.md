@@ -1,26 +1,26 @@
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-16 10:35 UTC_
+_Last updated: 2026-12-16 20:40 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 17068 | Python | Autonomous Hacking Agent for Red Team |
+| [openai/plugins](https://github.com/openai/plugins) | 9948 | JavaScript | OpenAI Plugins |
 
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 107700 | TypeScript | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 2506 | Rust | A fast, native Microsoft Teams chat client. |
 
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 273333 | Python | The agent that grows with you |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 108373 | TypeScript | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
 
-| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 14416 | Rust | Minecraft 26.3 rewritten in Rust. |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 71126 | HTML | from vibe coding to agentic engineering - practice makes claude perfect |
 
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 18192 | TypeScript | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 349462 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
 
-| [obra/superpowers](https://github.com/obra/superpowers) | 338883 | Shell | An agentic skills framework & software development methodology that works. |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 17689 | Python | Autonomous Hacking Agent for Red Team |
 
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | 41529 | JavaScript | Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry. |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | 1828 | C# | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents. |
 
-| [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 49619 | Python | Kronos: A Foundation Model for the Language of Financial Markets |
+| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 14735 | Rust | Minecraft 26.3 rewritten in Rust. |
 
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 348897 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
+| [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | 10840 | Python | No description provided. |
 
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 2190 | Rust | A fast, native Microsoft Teams chat client. |
+| [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | 3337 | Python | Community maintained hardware plugin for vLLM on Huawei Ascend |
