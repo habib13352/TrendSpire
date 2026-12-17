@@ -1,30 +1,30 @@
 <!-- TRENDING_START -->
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-17 03:54 UTC_
+_Last updated: 2026-12-17 17:30 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [openai/plugins](https://github.com/openai/plugins) | 10286 | JavaScript | OpenAI Plugins |
+| [openai/plugins](https://github.com/openai/plugins) | 10991 | JavaScript | OpenAI Plugins |
 
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 2677 | Rust | A fast, native Microsoft Teams chat client. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 350581 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
 
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 108811 | TypeScript | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 72223 | HTML | from vibe coding to agentic engineering - practice makes claude perfect |
 
-| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 71503 | HTML | from vibe coding to agentic engineering - practice makes claude perfect |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 5817 | Python | Skills for the Gemini API, SDK and model/agent interactions |
 
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 349818 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 2973 | Rust | A fast, native Microsoft Teams chat client. |
 
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 18141 | Python | Autonomous Hacking Agent for Red Team |
+| [gofiber/fiber](https://github.com/gofiber/fiber) | 40900 | Go | ⚡️ Express inspired web framework written in Go |
 
-| [Zaneris/passenger](https://github.com/Zaneris/passenger) | 1936 | C# | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents. |
+| [commaai/openpilot](https://github.com/commaai/openpilot) | 65136 | Python | openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars. |
 
-| [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 14899 | Rust | Minecraft 26.3 rewritten in Rust. |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 40736 | Go | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more |
 
-| [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | 10983 | Python | No description provided. |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | 2099 | C# | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use. |
 
-| [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | 3394 | Python | Community maintained hardware plugin for vLLM on Huawei Ascend |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 18873 | Python | Autonomous Hacking Agent for Red Team |
 <!-- TRENDING_END -->
 
 # TrendSpire
