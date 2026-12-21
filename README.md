@@ -1,30 +1,30 @@
 <!-- TRENDING_START -->
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-21 03:08 UTC_
+_Last updated: 2026-12-21 20:40 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [google/GNM](https://github.com/google/GNM) | 4476 | Python | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 8612 | TypeScript | Cinematic launch films and motion design from code, directed by your coding agent. |
 
-| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 888 | JavaScript | The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required. |
+| [google/GNM](https://github.com/google/GNM) | 6374 | Python | An open ecosystem of parametric human models and perception stacks, starting with GNM Head. |
 
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 7120 | TypeScript | Cinematic launch films and motion design from code, directed by your coding agent. |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 3921 | TypeScript | The #1 Open Source Pentest Harness |
 
-| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 23421 | TypeScript | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 132946 | Python | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages. |
 
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 23120 | Rust | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 12423 | Rust | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
 
-| [antirez/ds4](https://github.com/antirez/ds4) | 25090 | C | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 41603 | Python | "Vibe-Trading: Your Personal Trading Agent" |
 
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 52881 | Python | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | 11753 | Python | the LLM vulnerability scanner |
 
-| [google-research/harness2](https://github.com/google-research/harness2) | 31046 | Python | No description provided. |
+| [scenario-labs/skills](https://github.com/scenario-labs/skills) | 5589 | Python | Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity. |
 
-| [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 13035 | Python | claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 326227 | JavaScript | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. |
 
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 11877 | Rust | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola. |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | 23391 | Rust | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows |
 <!-- TRENDING_END -->
 
 # TrendSpire
