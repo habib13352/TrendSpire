@@ -1,30 +1,30 @@
 <!-- TRENDING_START -->
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-24 04:07 UTC_
+_Last updated: 2026-12-24 18:10 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | 29624 | Python | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 169649 | Python | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
 
-| [pydantic/pydantic](https://github.com/pydantic/pydantic) | 30236 | Python | Data validation using Python type hints |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 9220 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
 
-| [apache/kafka](https://github.com/apache/kafka) | 34477 | Java | Apache Kafka - A distributed event streaming platform |
+| [google/skills](https://github.com/google/skills) | 27330 | Python | Agent Skills for Google products and technologies |
 
-| [solidjs/solid](https://github.com/solidjs/solid) | 37219 | TypeScript | A declarative, efficient, and flexible JavaScript library for building user interfaces. |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 12047 | Python | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. |
 
-| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90257 | JavaScript | web development for the rest of us |
+| [earendil-works/pi](https://github.com/earendil-works/pi) | 129312 | TypeScript | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
 
-| [golang/go](https://github.com/golang/go) | 138429 | Go | The Go programming language |
+| [stablyai/orca](https://github.com/stablyai/orca) | 210389 | TypeScript | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. |
 
-| [dmlc/xgboost](https://github.com/dmlc/xgboost) | 29190 | C++ | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 9683 | Python | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
 
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99451 | Python | A high-throughput and memory-efficient inference and serving engine for LLMs |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 180948 | MDX | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy. |
 
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 215200 | TypeScript | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. |
+| [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 101761 | Python | real time face swap and one-click video deepfake with only a single image |
 
-| [electron/electron](https://github.com/electron/electron) | 124548 | C++ | Build cross-platform desktop apps with JavaScript, HTML, and CSS |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60750 | Go | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
 <!-- TRENDING_END -->
 
 # TrendSpire
