@@ -1,30 +1,30 @@
 <!-- TRENDING_START -->
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-26 03:50 UTC_
+_Last updated: 2026-12-26 17:13 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 18300 | Python | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 19234 | Python | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 |
 
-| [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 77989 | Dart | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 7866 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
 
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 10267 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 172658 | Python | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
 
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 61320 | Go | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
+| [google/or-tools](https://github.com/google/or-tools) | 15123 | C++ | Google's Operations Research tools: |
 
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | 30352 | Python | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 12488 | Python | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
 
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 171923 | Python | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
+| [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | 10929 | TypeScript | No description provided. |
 
-| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 11709 | Python | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
+| [thesysdev/openui](https://github.com/thesysdev/openui) | 26578 | TypeScript | The Open Standard for Generative UI |
 
-| [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | 3811 | C | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud. |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 61723 | Go | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
 
-| [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 9706 | TypeScript | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装 |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 10648 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
 
-| [pydantic/monty](https://github.com/pydantic/monty) | 10268 | Rust | A secure Python sandbox, written in Rust, for code written by AI. |
+| [future-agi/future-agi](https://github.com/future-agi/future-agi) | 6313 | Python | Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. |
 <!-- TRENDING_END -->
 
 # TrendSpire
