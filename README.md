@@ -1,30 +1,30 @@
 <!-- TRENDING_START -->
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-27 03:26 UTC_
+_Last updated: 2026-12-27 17:41 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 19760 | Python | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 20723 | Python | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 |
 
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 8124 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 8768 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
 
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 173122 | Python | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 126306 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
 
-| [google/or-tools](https://github.com/google/or-tools) | 15390 | C++ | Google's Operations Research tools: |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | 7833 | Python | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. |
 
-| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 13058 | Python | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. |
+| [google/or-tools](https://github.com/google/or-tools) | 15829 | C++ | Google's Operations Research tools: |
 
-| [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | 11044 | TypeScript | No description provided. |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 86979 | Python | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
 
-| [thesysdev/openui](https://github.com/thesysdev/openui) | 26884 | TypeScript | The Open Standard for Generative UI |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 11166 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
 
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 61949 | Go | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. |
+| [openai/whisper](https://github.com/openai/whisper) | 116111 | Python | Robust Speech Recognition via Large-Scale Weak Supervision |
 
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 10834 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 1002 | Python | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). |
 
-| [future-agi/future-agi](https://github.com/future-agi/future-agi) | 6535 | Python | Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0. |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 13830 | JavaScript | We're rebuilding and open-sourcing the world’s software from scratch. |
 <!-- TRENDING_END -->
 
 # TrendSpire
