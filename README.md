@@ -1,30 +1,30 @@
 <!-- TRENDING_START -->
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-28 03:54 UTC_
+_Last updated: 2026-12-28 21:53 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 21414 | Python | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达 |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 10603 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
 
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 9335 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 22547 | Python | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 |
 
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 127123 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
+| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 3409 | Rust | Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 |
 
-| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | 8189 | Python | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT. |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 27963 | Python | Autonomous Hacking Agent for Red Team |
 
-| [google/or-tools](https://github.com/google/or-tools) | 16074 | C++ | Google's Operations Research tools: |
+| [NVIDIA/warp](https://github.com/NVIDIA/warp) | 8639 | Python | A Python framework for GPU-accelerated simulation, robotics, and machine learning. |
 
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 87401 | Python | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
+| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | 2527 | TypeScript | Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. |
 
-| [google-gemini/demolab](https://github.com/google-gemini/demolab) | 11405 | JavaScript | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| [google/or-tools](https://github.com/google/or-tools) | 16479 | C++ | Google's Operations Research tools: |
 
-| [openai/whisper](https://github.com/openai/whisper) | 116420 | Python | Robust Speech Recognition via Large-Scale Weak Supervision |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 1639 | Python | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). |
 
-| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 1298 | Python | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 128522 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
 
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 14897 | JavaScript | We're rebuilding and open-sourcing the world’s software from scratch. |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 88219 | Python | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
 <!-- TRENDING_END -->
 
 # TrendSpire
