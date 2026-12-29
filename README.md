@@ -1,30 +1,30 @@
 <!-- TRENDING_START -->
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-29 05:17 UTC_
+_Last updated: 2026-12-29 19:30 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 11294 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 12744 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
 
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 22906 | Python | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 30003 | Python | Autonomous Hacking Agent for Red Team |
 
-| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 4079 | Rust | Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 23612 | Python | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 |
 
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 28647 | Python | Autonomous Hacking Agent for Red Team |
+| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5044 | Rust | Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 |
 
-| [NVIDIA/warp](https://github.com/NVIDIA/warp) | 8798 | Python | A Python framework for GPU-accelerated simulation, robotics, and machine learning. |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 7515 | TypeScript | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows. |
 
-| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | 2769 | TypeScript | Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 96565 | Go | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. |
 
-| [google/or-tools](https://github.com/google/or-tools) | 16657 | C++ | Google's Operations Research tools: |
+| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 130042 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
 
-| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 1823 | Python | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP). |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 360555 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
 
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 128996 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 132823 | Rust | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
 
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 88556 | Python | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
+| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 17123 | JavaScript | We're rebuilding and open-sourcing the world’s software from scratch. |
 <!-- TRENDING_END -->
 
 # TrendSpire
