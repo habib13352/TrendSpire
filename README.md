@@ -1,30 +1,30 @@
 <!-- TRENDING_START -->
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-30 04:09 UTC_
+_Last updated: 2026-12-30 18:56 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 13439 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
+| [cursor/plugins](https://github.com/cursor/plugins) | 32363 | TypeScript | Cursor plugin specification and official plugins |
 
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 30673 | Python | Autonomous Hacking Agent for Red Team |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 14609 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
 
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 23986 | Python | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 362144 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
 
-| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5343 | Rust | Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 |
+| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 46561 | Python | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
 
-| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 8073 | TypeScript | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows. |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 133815 | Rust | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
 
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 96785 | Go | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 31781 | Python | Autonomous Hacking Agent for Red Team |
 
-| [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 130512 | Python | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees. |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 97131 | Go | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. |
 
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 361094 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
+| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5762 | HTML | Paused. Updates: thisnick.me/updates |
 
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 133175 | Rust | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 69798 | JavaScript | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. |
 
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | 17816 | JavaScript | We're rebuilding and open-sourcing the world’s software from scratch. |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 89533 | Python | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
 <!-- TRENDING_END -->
 
 # TrendSpire
