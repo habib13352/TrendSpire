@@ -1,26 +1,26 @@
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2026-12-31 04:20 UTC_
+_Last updated: 2026-12-31 19:22 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [cursor/plugins](https://github.com/cursor/plugins) | 33032 | TypeScript | Cursor plugin specification and official plugins |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 15815 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
 
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 15010 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 363448 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
 
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 362615 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 55910 | TypeScript | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. |
 
-| [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 46855 | Python | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning |
+| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 90435 | Python | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
 
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 134168 | Rust | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. |
+| [soxoj/maigret](https://github.com/soxoj/maigret) | 42809 | Python | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
 
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 32317 | Python | Autonomous Hacking Agent for Red Team |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 227201 | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. |
 
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 97297 | Go | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. |
+| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 9330 | TypeScript | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. |
 
-| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5792 | HTML | Paused. Updates: thisnick.me/updates |
+| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 8696 | Go | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
 
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 70068 | JavaScript | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering. |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 88185 | Python | An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. |
 
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 89916 | Python | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
+| [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | 7536 | Rust | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. |
