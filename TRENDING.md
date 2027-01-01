@@ -1,26 +1,26 @@
 # 📈 GitHub Trending - Daily
 
-_Last updated: 2027-01-01 04:39 UTC_
+_Last updated: 2027-01-01 19:19 UTC_
 
 | Repository | ⭐ Stars | Language | Description |
 |------------|--------:|----------|-------------|
 
-| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 16085 | Python | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. |
+| [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | 9202 | Rust | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. |
 
-| [mattpocock/skills](https://github.com/mattpocock/skills) | 363735 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 364512 | Shell | Skills for Real Engineers. Straight from my .agents directory. |
 
-| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 56069 | TypeScript | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 228133 | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. |
 
-| [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 90695 | Python | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows. |
+| [t8y2/motty](https://github.com/t8y2/motty) | 6814 | Go | SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker. |
 
-| [soxoj/maigret](https://github.com/soxoj/maigret) | 43051 | Python | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 42384 | Rust | Hundreds of models & providers. One command to find what runs on your hardware. |
 
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 227488 | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. |
+| [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | 28295 | Python | See, listen, and speak while thinking and acting. |
 
-| [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 9731 | TypeScript | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 56335 | TypeScript | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. |
 
-| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 8812 | Go | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
+| [soxoj/maigret](https://github.com/soxoj/maigret) | 43562 | Python | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
 
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 88373 | Python | An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. |
+| [google/osv-scanner](https://github.com/google/osv-scanner) | 12534 | Go | Vulnerability scanner written in Go which uses the data provided by https://osv.dev |
 
-| [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | 7976 | Rust | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series. |
+| [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | 73535 | Rust | Truly independent web browser |
